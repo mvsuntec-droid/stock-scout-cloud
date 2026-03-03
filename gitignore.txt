@@ -1,0 +1,13 @@
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
